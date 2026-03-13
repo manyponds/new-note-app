@@ -1,0 +1,452 @@
+/* ============================================
+   Lists — Canvas V3
+
+   Clean, title-first rows. Minimal chrome.
+   Active state uses lavender tint.
+   ============================================ */
+
+/* --- View Toggle (Organized/Messy/Both) --- */
+
+.view-toggle {
+  display: flex;
+  gap: 1px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  padding: 2px;
+  margin-top: 8px;
+}
+
+.view-toggle-btn {
+  flex: 1;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 4px 8px;
+  border: none;
+  background: transparent;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  border-radius: var(--radius-xs);
+  transition: all var(--spring);
+  font-family: var(--font-sans);
+  text-align: center;
+  letter-spacing: -0.05px;
+}
+
+.view-toggle-btn:hover {
+  color: var(--text-secondary);
+}
+
+.view-toggle-btn.active {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* --- Note List Container --- */
+
+.note-list {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-primary);
+}
+
+.note-list-header {
+  padding: 18px 16px 12px;
+  flex-shrink: 0;
+}
+
+.note-list-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  letter-spacing: -0.2px;
+}
+
+/* --- List Toolbar --- */
+
+.note-list-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.note-list-toolbar .note-list-title {
+  margin-bottom: 0;
+}
+
+.note-list-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* --- Search Input --- */
+
+.note-list-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  padding: 7px 10px;
+  transition: all var(--transition-base);
+}
+
+.note-list-search:focus-within {
+  background: var(--bg-tertiary);
+  box-shadow: 0 0 0 1px var(--accent-soft);
+}
+
+.note-list-search .icon {
+  width: 14px;
+  height: 14px;
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+.note-list-search input {
+  flex: 1;
+  border: none;
+  background: none;
+  font-size: 13px;
+  color: var(--text-primary);
+  outline: none;
+  font-family: var(--font-sans);
+}
+
+.note-list-search input::placeholder {
+  color: var(--text-tertiary);
+}
+
+/* --- List Scroll Area --- */
+
+.note-list-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 8px 8px;
+}
+
+/* --- Quick Add --- */
+
+.quick-add {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  margin-bottom: 2px;
+}
+
+.quick-add .round-check-placeholder {
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid var(--text-tertiary);
+  border-radius: 50%;
+  flex-shrink: 0;
+  opacity: 0.3;
+}
+
+.quick-add-type-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  border-radius: var(--radius-xs);
+  transition: background var(--transition-fast);
+}
+
+.quick-add-type-toggle:hover {
+  background: var(--bg-hover);
+}
+
+.quick-add-type-toggle.detail {
+  width: 22px;
+  height: 22px;
+}
+
+.quick-add-type-toggle.detail .round-check-placeholder {
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid var(--text-tertiary);
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.quick-add input {
+  flex: 1;
+  border: none;
+  background: none;
+  font-size: 13px;
+  color: var(--text-primary);
+  outline: none;
+  font-family: var(--font-sans);
+}
+
+.quick-add input::placeholder {
+  color: var(--text-tertiary);
+}
+
+/* --- Note Item --- */
+
+.note-item {
+  padding: 10px 8px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border-radius: var(--radius-sm);
+  margin-bottom: 0;
+  position: relative;
+}
+
+.note-item:hover {
+  background: var(--bg-hover);
+}
+
+.note-item.active {
+  background: var(--accent-soft);
+}
+
+/* Active indicator bar on left */
+.note-item.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: var(--accent);
+  border-radius: 1px;
+}
+
+.note-item.nest-drag-over {
+  outline: 2px dashed var(--accent);
+  outline-offset: -2px;
+  background: var(--accent-soft);
+}
+
+.note-item.drag-before,
+.pane-list-item.drag-before {
+  box-shadow: inset 0 2px 0 var(--accent);
+}
+
+.note-item.drag-after,
+.pane-list-item.drag-after {
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+.note-item.drag-inside,
+.pane-list-item.drag-inside {
+  outline: 2px dashed var(--accent);
+  outline-offset: -2px;
+  background: var(--accent-soft);
+}
+
+/* --- Note Item Title --- */
+
+.note-item-title {
+  font-size: 13px;
+  font-weight: 450;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  letter-spacing: -0.05px;
+}
+
+.note-item.active .note-item-title {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.note-item.done .note-item-title {
+  text-decoration: line-through;
+  color: var(--text-tertiary);
+}
+
+.note-item-delete {
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.note-item:hover .note-item-delete {
+  opacity: 1;
+}
+
+/* --- Pane List Item Layout --- */
+
+.pane-list-item.nest-drag-over {
+  outline: 2px dashed var(--accent);
+  outline-offset: -2px;
+  background: var(--accent-soft);
+  border-radius: var(--radius-sm);
+}
+
+.pane-list-item-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pane-list-item-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.pane-list-item-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pane-list-item-top .note-item-title {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+/* --- Date Badge --- */
+
+.date-badge {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.date-badge.overdue {
+  color: var(--danger);
+}
+
+/* --- Round Checkbox --- */
+
+.round-check {
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid var(--text-tertiary);
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--spring);
+  flex-shrink: 0;
+  background: transparent;
+  opacity: 0.6;
+}
+
+.round-check:hover {
+  border-color: var(--accent);
+  opacity: 1;
+}
+
+.round-check.checked {
+  background: var(--accent);
+  border-color: var(--accent);
+  opacity: 1;
+}
+
+.round-check.checked svg {
+  color: white;
+}
+
+.round-check svg {
+  width: 10px;
+  height: 10px;
+  color: transparent;
+}
+
+/* --- List Item Expand --- */
+
+.list-item-expand {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+  padding: 0;
+  border-radius: 3px;
+  transition: all var(--transition-fast);
+}
+
+.list-item-expand:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.list-item-expand .icon {
+  width: 12px;
+  height: 12px;
+  transition: transform var(--spring);
+}
+
+.list-item-expand.expanded .icon {
+  transform: rotate(90deg);
+}
+
+.list-item-children {
+  padding-left: 28px;
+}
+
+/* --- Organized Group Header --- */
+
+.organized-group-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  padding: 6px 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition-fast);
+}
+
+.organized-group-header:hover {
+  background: var(--bg-hover);
+}
+
+.organized-group-header .ai-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.organized-group-header .count {
+  font-size: 10px;
+  color: var(--text-tertiary);
+}
+
+/* --- Folder Sections --- */
+
+.folder-note-section {
+  margin-bottom: 12px;
+}
+
+.folder-section-label {
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--text-tertiary);
+  margin-bottom: 6px;
+  opacity: 0.7;
+}

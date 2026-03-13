@@ -1,0 +1,2 @@
+[     346ms] [WARNING] [tiptap warn]: Duplicate extension names found: ['link', 'underline']. This can lead to issues. @ http://127.0.0.1:4173/assets/index-CseJJurJ.js:61
+[     380ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:4173/favicon.ico:0

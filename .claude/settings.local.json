@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(*)",
+      "Bash(*)",
+      "Read",
+      "Edit",
+      "Write",
+      "mcp__apple-notes__list-notes",
+      "mcp__apple-notes__get-note-by-id",
+      "WebFetch(domain:ui.shadcn.com)"
+    ]
+  }
+}

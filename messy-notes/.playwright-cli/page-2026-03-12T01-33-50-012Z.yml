@@ -1,0 +1,357 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - button "All" [ref=e7] [cursor=pointer]
+      - button "Personal" [ref=e8] [cursor=pointer]
+      - button "Work" [ref=e9] [cursor=pointer]
+      - button "Side project" [ref=e10] [cursor=pointer]
+    - button "Manage workspaces" [ref=e11] [cursor=pointer]:
+      - img [ref=e12]
+  - generic [ref=e13]:
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - generic [ref=e18]: Canvas
+        - button "New item" [ref=e19] [cursor=pointer]:
+          - img [ref=e20]
+      - generic [ref=e22]:
+        - button "Inbox 66" [ref=e23] [cursor=pointer]:
+          - img [ref=e24]
+          - generic [ref=e27]: Inbox
+          - generic [ref=e28]: "66"
+        - button "All 87" [ref=e29] [cursor=pointer]:
+          - img [ref=e30]
+          - generic [ref=e33]: All
+          - generic [ref=e34]: "87"
+        - button "Today's Focus" [ref=e35] [cursor=pointer]:
+          - img [ref=e36]
+          - generic [ref=e38]: Today's Focus
+        - button "Unorganized" [ref=e39] [cursor=pointer]:
+          - img [ref=e40]
+          - generic [ref=e43]: Unorganized
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - generic [ref=e46]: Projects
+            - button "Add projects folder" [ref=e47] [cursor=pointer]:
+              - img [ref=e48]
+          - button "📁 Sortie 1" [ref=e50] [cursor=pointer]:
+            - generic [ref=e51]: 📁
+            - generic [ref=e52]: Sortie
+            - generic [ref=e53]: "1"
+          - button "📁 Move Project 1" [ref=e55] [cursor=pointer]:
+            - generic [ref=e56]: 📁
+            - generic [ref=e57]: Move Project
+            - generic [ref=e58]: "1"
+          - button "📁 Note App 1" [ref=e60] [cursor=pointer]:
+            - generic [ref=e61]: 📁
+            - generic [ref=e62]: Note App
+            - generic [ref=e63]: "1"
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e66]: Dev
+            - button "Add dev folder" [ref=e67] [cursor=pointer]:
+              - img [ref=e68]
+          - button "📁 AI 1" [ref=e70] [cursor=pointer]:
+            - generic [ref=e71]: 📁
+            - generic [ref=e72]: AI
+            - generic [ref=e73]: "1"
+          - button "📁 Coding 1" [ref=e75] [cursor=pointer]:
+            - generic [ref=e76]: 📁
+            - generic [ref=e77]: Coding
+            - generic [ref=e78]: "1"
+          - button "📁 Design 1" [ref=e80] [cursor=pointer]:
+            - generic [ref=e81]: 📁
+            - generic [ref=e82]: Design
+            - generic [ref=e83]: "1"
+          - button "📁 Learning 1" [ref=e85] [cursor=pointer]:
+            - generic [ref=e86]: 📁
+            - generic [ref=e87]: Learning
+            - generic [ref=e88]: "1"
+          - button "📁 Social 1" [ref=e90] [cursor=pointer]:
+            - generic [ref=e91]: 📁
+            - generic [ref=e92]: Social
+            - generic [ref=e93]: "1"
+        - generic [ref=e94]:
+          - generic [ref=e95]:
+            - generic [ref=e96]: Media
+            - button "Add media folder" [ref=e97] [cursor=pointer]:
+              - img [ref=e98]
+          - button "📁 Music Videos 8" [ref=e100] [cursor=pointer]:
+            - generic [ref=e101]: 📁
+            - generic [ref=e102]: Music Videos
+            - generic [ref=e103]: "8"
+          - button "📁 Trailers 1" [ref=e105] [cursor=pointer]:
+            - generic [ref=e106]: 📁
+            - generic [ref=e107]: Trailers
+            - generic [ref=e108]: "1"
+          - button "📁 Music Gear 4" [ref=e110] [cursor=pointer]:
+            - generic [ref=e111]: 📁
+            - generic [ref=e112]: Music Gear
+            - generic [ref=e113]: "4"
+        - button "Archived Items" [ref=e114] [cursor=pointer]:
+          - img [ref=e115]
+          - generic [ref=e118]: Archived Items
+      - button "Settings" [ref=e120] [cursor=pointer]:
+        - img [ref=e121]
+        - generic [ref=e124]: Settings
+    - separator [ref=e125]
+    - generic [ref=e128]:
+      - generic [ref=e129]:
+        - generic [ref=e130]: Projects
+        - generic [ref=e131]:
+          - button "Sortie 1" [ref=e132] [cursor=pointer]:
+            - generic [ref=e134]: Sortie
+            - generic [ref=e135]: "1"
+            - img [ref=e136]
+          - generic [ref=e140] [cursor=pointer]:
+            - img [ref=e141]
+            - generic [ref=e145]:
+              - generic [ref=e146]: Sortie Marketing Study
+              - button "Archive" [ref=e147]:
+                - img [ref=e148]
+        - generic [ref=e151]:
+          - button "Move Project 1" [ref=e152] [cursor=pointer]:
+            - generic [ref=e154]: Move Project
+            - generic [ref=e155]: "1"
+            - img [ref=e156]
+          - generic [ref=e160] [cursor=pointer]:
+            - img [ref=e161]
+            - generic [ref=e165]:
+              - generic [ref=e166]: Jupiter Companion
+              - button "Archive" [ref=e167]:
+                - img [ref=e168]
+        - generic [ref=e171]:
+          - button "Note App 1" [ref=e172] [cursor=pointer]:
+            - generic [ref=e174]: Note App
+            - generic [ref=e175]: "1"
+            - img [ref=e176]
+          - generic [ref=e180] [cursor=pointer]:
+            - img [ref=e181]
+            - generic [ref=e185]:
+              - generic [ref=e186]: The companion app for every book / Oku
+              - button "Archive" [ref=e187]:
+                - img [ref=e188]
+      - generic [ref=e191]:
+        - generic [ref=e192]: Dev
+        - generic [ref=e193]:
+          - button "AI 1" [ref=e194] [cursor=pointer]:
+            - generic [ref=e196]: AI
+            - generic [ref=e197]: "1"
+            - img [ref=e198]
+          - generic [ref=e202] [cursor=pointer]:
+            - img [ref=e203]
+            - generic [ref=e207]:
+              - generic [ref=e208]: "(15) updating a forked repository (beginner - intermediate) anthony explains #281 - YouTube"
+              - button "Archive" [ref=e209]:
+                - img [ref=e210]
+        - generic [ref=e213]:
+          - button "Coding 1" [ref=e214] [cursor=pointer]:
+            - generic [ref=e216]: Coding
+            - generic [ref=e217]: "1"
+            - img [ref=e218]
+          - generic [ref=e222] [cursor=pointer]:
+            - img [ref=e223]
+            - generic [ref=e227]:
+              - generic [ref=e228]: "RafalWilinski/mcp-apple-notes: Talk with your notes in Claude. RAG over your Apple Notes using Mode..."
+              - button "Archive" [ref=e229]:
+                - img [ref=e230]
+        - generic [ref=e233]:
+          - button "Design 1" [ref=e234] [cursor=pointer]:
+            - generic [ref=e236]: Design
+            - generic [ref=e237]: "1"
+            - img [ref=e238]
+          - generic [ref=e242] [cursor=pointer]:
+            - img [ref=e243]
+            - generic [ref=e247]:
+              - generic [ref=e248]: Is This the Future of Isometric Design? 3D + Animation Workflow (Adobe Project Neo) - YouTube
+              - button "Archive" [ref=e249]:
+                - img [ref=e250]
+        - generic [ref=e253]:
+          - button "Learning 1" [ref=e254] [cursor=pointer]:
+            - generic [ref=e256]: Learning
+            - generic [ref=e257]: "1"
+            - img [ref=e258]
+          - generic [ref=e262] [cursor=pointer]:
+            - img [ref=e263]
+            - generic [ref=e267]:
+              - generic [ref=e268]: Canvas
+              - button "Archive" [ref=e269]:
+                - img [ref=e270]
+        - generic [ref=e273]:
+          - button "Social 1" [ref=e274] [cursor=pointer]:
+            - generic [ref=e276]: Social
+            - generic [ref=e277]: "1"
+            - img [ref=e278]
+          - generic [ref=e282] [cursor=pointer]:
+            - img [ref=e283]
+            - generic [ref=e287]:
+              - generic [ref=e288]: x.com/RafalWilinski
+              - button "Archive" [ref=e289]:
+                - img [ref=e290]
+      - generic [ref=e293]:
+        - generic [ref=e294]: Media
+        - generic [ref=e295]:
+          - button "Music Videos 8" [ref=e296] [cursor=pointer]:
+            - generic [ref=e298]: Music Videos
+            - generic [ref=e299]: "8"
+            - img [ref=e300]
+          - generic [ref=e304] [cursor=pointer]:
+            - img [ref=e305]
+            - generic [ref=e309]:
+              - generic [ref=e310]: "Amazon Music presents: Thundercat feat. WILLOW - ThunderWave - YouTube"
+              - button "Archive" [ref=e311]:
+                - img [ref=e312]
+          - generic [ref=e317] [cursor=pointer]:
+            - img [ref=e318]
+            - generic [ref=e322]:
+              - generic [ref=e323]: Baby Keem - Good Flirts (Official Video) ft. Kendrick Lamar, Momo Boyd - YouTube
+              - button "Archive" [ref=e324]:
+                - img [ref=e325]
+          - generic [ref=e330] [cursor=pointer]:
+            - img [ref=e331]
+            - generic [ref=e335]:
+              - generic [ref=e336]: katujin Dopeboydreams - Blitz Musik [Official Music Video] - YouTube
+              - button "Archive" [ref=e337]:
+                - img [ref=e338]
+          - generic [ref=e343] [cursor=pointer]:
+            - img [ref=e344]
+            - generic [ref=e348]:
+              - generic [ref=e349]: Lade - Easy Money (Official Music Video) - YouTube
+              - button "Archive" [ref=e350]:
+                - img [ref=e351]
+          - generic [ref=e356] [cursor=pointer]:
+            - img [ref=e357]
+            - generic [ref=e361]:
+              - generic [ref=e362]: MAVI - drunk prayer (Official Video) - YouTube
+              - button "Archive" [ref=e363]:
+                - img [ref=e364]
+          - generic [ref=e369] [cursor=pointer]:
+            - img [ref=e370]
+            - generic [ref=e374]:
+              - generic [ref=e375]: MILK TALK「THE BAY」(Official Music Video) - YouTube
+              - button "Archive" [ref=e376]:
+                - img [ref=e377]
+          - generic [ref=e382] [cursor=pointer]:
+            - img [ref=e383]
+            - generic [ref=e387]:
+              - generic [ref=e388]: Quiet Light - "Berlin" (Official Music Video) - YouTube
+              - button "Archive" [ref=e389]:
+                - img [ref=e390]
+          - generic [ref=e395] [cursor=pointer]:
+            - img [ref=e396]
+            - generic [ref=e400]:
+              - generic [ref=e401]: Yakiyn - GET THE LOOT (Official Video) - YouTube
+              - button "Archive" [ref=e402]:
+                - img [ref=e403]
+        - generic [ref=e406]:
+          - button "Trailers 1" [ref=e407] [cursor=pointer]:
+            - generic [ref=e409]: Trailers
+            - generic [ref=e410]: "1"
+            - img [ref=e411]
+          - generic [ref=e415] [cursor=pointer]:
+            - img [ref=e416]
+            - generic [ref=e420]:
+              - generic [ref=e421]: AfterQuest - Official Trailer | The MIX | Kinda Funny Spring Game Showcase - YouTube
+              - button "Archive" [ref=e422]:
+                - img [ref=e423]
+        - generic [ref=e426]:
+          - button "Music Gear 4" [ref=e427] [cursor=pointer]:
+            - generic [ref=e429]: Music Gear
+            - generic [ref=e430]: "4"
+            - img [ref=e431]
+          - generic [ref=e435] [cursor=pointer]:
+            - img [ref=e436]
+            - generic [ref=e440]:
+              - generic [ref=e441]: "(11) Move Everything: On-Device Youtube Sampling for Ableton Move - YouTube"
+              - button "Archive" [ref=e442]:
+                - img [ref=e443]
+          - generic [ref=e448] [cursor=pointer]:
+            - img [ref=e449]
+            - generic [ref=e453]:
+              - generic [ref=e454]: (6) Friendzone :( - YouTube
+              - button "Archive" [ref=e455]:
+                - img [ref=e456]
+          - generic [ref=e461] [cursor=pointer]:
+            - img [ref=e462]
+            - generic [ref=e466]:
+              - generic [ref=e467]: "Introducing Expo Agent (beta): build real, production-quality native apps from your browser - YouTu..."
+              - button "Archive" [ref=e468]:
+                - img [ref=e469]
+          - generic [ref=e474] [cursor=pointer]:
+            - img [ref=e475]
+            - generic [ref=e479]:
+              - generic [ref=e480]: Novation Launch Control MK3 // and how to add any feature (almost!) to a MIDI controller // Review...
+              - button "Archive" [ref=e481]:
+                - img [ref=e482]
+    - separator [ref=e485]
+    - generic [ref=e488]:
+      - generic [ref=e489]:
+        - generic [ref=e490]:
+          - generic [ref=e491]:
+            - generic [ref=e492]: Location
+            - combobox [ref=e493]:
+              - option "Sortie"
+              - option "Move Project"
+              - option "Note App"
+              - option "AI" [selected]
+              - option "Coding"
+              - option "Design"
+              - option "Learning"
+              - option "Social"
+              - option "Music Videos"
+              - option "Trailers"
+              - option "Music Gear"
+          - generic [ref=e494]:
+            - button "Messy" [ref=e495] [cursor=pointer]:
+              - img [ref=e496]
+              - generic [ref=e498]: Messy
+            - button "Preview" [ref=e499] [cursor=pointer]:
+              - img [ref=e500]
+              - generic [ref=e503]: Preview
+            - button "Attach" [ref=e504] [cursor=pointer]:
+              - img [ref=e505]
+              - generic [ref=e509]: Attach
+        - generic [ref=e510]:
+          - button "Note — click to convert to todo" [ref=e511] [cursor=pointer]:
+            - img [ref=e512]
+          - textbox "Untitled" [ref=e515]: "(15) updating a forked repository (beginner - intermediate) anthony explains #281 - YouTube"
+        - generic [ref=e516]:
+          - generic [ref=e517]: less than a minute ago
+          - generic [ref=e518]: ·
+          - generic [ref=e519]: 0 words
+        - generic [ref=e520]:
+          - generic [ref=e521]:
+            - generic [ref=e522]:
+              - img [ref=e523]
+              - text: Priority
+            - combobox "Priority" [ref=e525]:
+              - option "High"
+              - option "Normal" [selected]
+              - option "Low"
+          - generic [ref=e526]:
+            - generic [ref=e527]:
+              - img [ref=e528]
+              - text: Status
+            - combobox "Status" [ref=e531]:
+              - option "Open" [selected]
+              - option "In progress"
+              - option "Blocked"
+              - option "Done"
+          - generic [ref=e532]:
+            - generic [ref=e533]:
+              - img [ref=e534]
+              - text: Due date
+            - textbox "Due date" [ref=e536]
+          - generic [ref=e537]:
+            - generic [ref=e538]:
+              - img [ref=e539]
+              - text: Tags
+            - textbox "Tags" [ref=e542]:
+              - /placeholder: comma, separated, tags
+      - generic [ref=e543]:
+        - paragraph [ref=e546]: Start writing...
+        - generic [ref=e548]:
+          - generic [ref=e549]: Sub-items
+          - generic [ref=e550]: "0"
+          - button "Add sub-item" [ref=e551] [cursor=pointer]:
+            - img [ref=e552]
+  - region "Notifications alt+T"

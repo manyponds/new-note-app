@@ -1,0 +1,223 @@
+/* ============================================
+   Detail Panels
+   ============================================ */
+
+.folder-sort-select {
+  font-size: 12px;
+  font-family: var(--font-sans);
+  padding: 4px 8px;
+  border: none;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  cursor: pointer;
+  outline: none;
+}
+
+.folder-item-type-icon {
+  padding: 2px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.item-type-badge {
+  font-size: 10px;
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: var(--bg-tertiary);
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  font-weight: 500;
+}
+
+.folder-item-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-family: var(--font-sans);
+  padding: 3px 8px;
+  border: none;
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.folder-item-action:hover {
+  background: var(--bg-active);
+  color: var(--text-primary);
+}
+
+.folder-item-action.danger:hover {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.item-detail-header {
+  padding: 24px 40px 0;
+}
+
+.item-detail-kicker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-tertiary);
+  margin-bottom: 12px;
+}
+
+.item-detail-title-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.item-detail-title {
+  width: 100%;
+  border: none;
+  resize: vertical;
+  background: none;
+  outline: none;
+  font-size: 24px;
+  line-height: 1.3;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+}
+
+.item-detail-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.item-detail-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 40px 40px;
+}
+
+.item-detail-section {
+  max-width: 680px;
+  margin-bottom: 24px;
+}
+
+.item-detail-section-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-tertiary);
+  margin-bottom: 8px;
+}
+
+.item-detail-input {
+  width: 100%;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  outline: none;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-family: var(--font-sans);
+}
+
+.item-detail-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item-detail-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  border: none;
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.item-detail-link:hover {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.item-detail-empty {
+  font-size: 12px;
+  color: var(--text-tertiary);
+}
+
+.subtask-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.subtask-list.detail {
+  gap: 6px;
+}
+
+.subtask-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 0;
+}
+
+.subtask-item.done .subtask-text {
+  text-decoration: line-through;
+  color: var(--text-tertiary);
+}
+
+.subtask-check {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.subtask-text {
+  font-size: 12px;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.subtask-remove {
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.subtask-item:hover .subtask-remove {
+  opacity: 1;
+}
+
+.subtask-add {
+  margin-top: 4px;
+}
+
+.subtask-add-input {
+  width: 100%;
+  font-size: 12px;
+  font-family: var(--font-sans);
+  padding: 4px 6px;
+  border: none;
+  background: var(--bg-tertiary);
+  border-radius: 4px;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.subtask-add-input:focus {
+  background: var(--bg-active);
+}
